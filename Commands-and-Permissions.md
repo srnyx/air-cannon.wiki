@@ -7,6 +7,6 @@
 
 # Permissions
 
-| Permission          | Description                 | Default |
-|:--------------------|:----------------------------|:--------|
-| `aircannon.command` | Allows access to /aircannon | `op`    |
+| Permission          | Description                   | Default |
+|:--------------------|:------------------------------|:--------|
+| `aircannon.command` | Allows access to `/aircannon` | `op`    |
