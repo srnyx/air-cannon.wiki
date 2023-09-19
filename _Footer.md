@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/air-cannon
 [Hangar]: https://hangar.papermc.io/srnyx/AirCannon
-[Spigot]: https://spigotmc.org/resources/######
+[Spigot]: https://spigotmc.org/resources/112698
 [Bukkit]: https://dev.bukkit.org/projects/air-cannon
 [GitHub]: https://github.com/srnyx/air-cannon/releases
 
